@@ -1,7 +1,7 @@
 name: banking_notification_parser
 description: A lightweight engine to parse Android SMS notifications from banking and UPI apps like GPay, PhonePe, Paytm into structured data.
 version: 1.0.0
-
+homepage: https://github.com/vrishin-m/flutter_package_bank_notification
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
